@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Skillentra Admin Portal</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+}
+
+body {
+  background: #0f172a;
+  color: white;
+  padding: 30px;
+}
+
+.header {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #38bdf8;
+}
+
+/* Top buttons */
+.top-bar {
+  text-align: right;
+  margin-bottom: 20px;
+}
+
+.top-btn {
+  padding: 8px 14px;
+  margin-left: 10px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  color: white;
+  font-size: 13px;
+}
+
+.profile { background: #6366f1; }
+.logout { background: #ef4444; }
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.section {
+  margin-bottom: 25px;
+  padding: 20px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.05);
+  box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+}
+
+.section-title {
+  margin-bottom: 15px;
+  font-size: 18px;
+  color: #38bdf8;
+}
+
+.action-btn {
+  padding: 10px 16px;
+  margin: 6px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s;
+  display: inline-block;
+  text-decoration: none;
+  color: white;
+}
+
+.action-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+}
+
+.create { background: #22c55e; }
+.remove { background: #ef4444; }
+.find { background: #3b82f6; }
+.update { background: #f59e0b; }
+.view { background: #8b5cf6; }
+
+</style>
+</head>
+
+<body>
+
+<div class="header">Skillentra Admin Portal</div>
+
+<div class="top-bar">
+  <a href="profile" class="top-btn profile">Profile</a>
+  <a href="logout" class="top-btn logout">Logout</a>
+</div>
+
+<div class="container">
+
+  <!-- Trainer Management -->
+  <div class="section">
+    <div class="section-title">Trainer Management</div>
+
+    <a href="createServlet?role=trainer" class="action-btn create">Create Trainer</a>
+    <a href="deleteServlet?role=trainer" class="action-btn remove">Remove Trainer</a>
+    <a href="findServlet?role=trainer" class="action-btn find">Find Trainer</a>
+    <a href="updateServlet?role=trainer" class="action-btn update">Update Trainer</a>
+    <a href="viewAll?tableName=trainerdetails" class="action-btn view">View All Trainers</a>
+
+  </div>
+
+  <!-- Student Management -->
+  <div class="section">
+    <div class="section-title">Student Management</div>
+
+    <a href="createServlet?role=student" class="action-btn create">Create Student</a>
+    <a href="deleteServlet?role=student" class="action-btn remove">Remove Student</a>
+    <a href="findServlet?role=student" class="action-btn find">Find Student</a>
+    <a href="updateServlet?role=student" class="action-btn update">Update Student</a>
+    <a href="viewAll?tableName=studentdetails" class="action-btn view">View All Students</a>
+
+  </div>
+
+  <!-- Batch Management -->
+  <div class="section">
+    <div class="section-title">Batch Management</div>
+
+    <a href="CreateNewBatch.html" class="action-btn create">Create New Batch</a>
+    <a href="AddStudentToBatch.html" class="action-btn update">Add Student to Batch</a>
+    <a href="SearchByBatchCode.html" class="action-btn find">Search by Batch-Code</a>
+    <a href="viewAllBatches" class="action-btn view">View All Batches</a>
+
+  </div>
+
+</div>
+
+</body>
+</html>

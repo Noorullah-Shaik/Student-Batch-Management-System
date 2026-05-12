@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Create Batch</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #1e3c72, #2a5298);
+    }
+
+    form {
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(12px);
+        padding: 30px;
+        border-radius: 15px;
+        width: 320px;
+        box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+        text-align: center;
+        border: 1px solid rgba(255,255,255,0.2);
+    }
+
+    h2 {
+        color: #ffffff;
+        margin-bottom: 20px;
+        font-weight: 500;
+    }
+
+    input {
+        width: 100%;
+        padding: 10px;
+        margin: 8px 0;
+        border: none;
+        border-radius: 8px;
+        outline: none;
+        background: rgba(255,255,255,0.2);
+        color: white;
+        font-size: 14px;
+        transition: 0.3s;
+    }
+
+    input::placeholder {
+        color: #e0e0e0;
+    }
+
+    input:focus {
+        background: rgba(255,255,255,0.3);
+        box-shadow: 0 0 8px rgba(0,198,255,0.6);
+    }
+
+    button {
+        width: 100%;
+        padding: 10px;
+        margin-top: 15px;
+        border: none;
+        border-radius: 8px;
+        background: linear-gradient(to right, #00c6ff, #0072ff);
+        color: white;
+        font-size: 15px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        transform: scale(1.05);
+        box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    }
+
+    button:active {
+        transform: scale(0.98);
+    }
+</style>
+
+</head>
+
+<body>
+
+<form action="createNewBatch" method="get">
+    <h2>Create New Batch</h2>
+     
+    <input type="text" name="id" placeholder="Enter the Batch-ID" required>
+    <input type="text" name="batchcode" placeholder="Enter the Batch-Code" required>
+    <input type="text" name="subject" placeholder="Enter the Subject" required>
+    <input type="text" name="classroomno" placeholder="Enter the Classroom Number" required>
+    <input type="text" name="start" placeholder="Enter the Starting-Time" required>
+    <input type="text" name="end" placeholder="Enter the Ending-Time" required>
+    <input type="text" name="trainerid" placeholder="Enter the Trainer-Id" required>
+
+    <button type="submit">Submit</button>
+</form>
+
+</body>
+</html>

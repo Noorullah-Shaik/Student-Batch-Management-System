@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Login Page</title>
+<link rel="stylesheet" href="Login.css">
+</head>
+<body>
+	<div class="container">
+    	<h1 class="title">Welcome to Login Page</h1>
+
+	   <form class="login-form" action="login" method="post">
+	       <h3 class="subtitle">Please Select Your Role</h3>
+	
+	       <select name="role" class="input-field" required>
+	           <option value="" disabled selected>Role</option>
+	           <option value="admindetails">Admin</option>
+	           <option value="trainerdetails">Trainer</option>
+	           <option value="studentdetails">Student</option>
+	       </select>
+	
+	       <input type="text" name="username" class="input-field" placeholder="Enter Your Username" required>
+	
+	       <input type="password" name="password" class="input-field" placeholder="Enter Your Password" required>
+	
+	       <button type="submit" class="btn">Submit</button>
+	       
+	       <p class="signup-text">
+	            Create new account? 
+	            <a href="SignUp.html">SignUp</a>
+        	</p>
+	   </form>
+	</div>
+</body>
+</html>

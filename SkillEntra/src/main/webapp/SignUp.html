@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>SignUp Page</title>
+<link rel="stylesheet" href="SignUp.css">
+</head>
+<body>
+	<div class="container">
+    <h1 class="title">Create Account</h1>
+
+    <form class="signup-form" action="signup" method="post">
+
+        <select name="role" class="input-field" required>
+            <option value="" disabled selected>Select Role</option>
+            <option value="admindetails">Admin</option>
+            <option value="trainerdetails">Trainer</option>
+            <option value="studentdetails">Student</option>
+        </select>
+
+        <input type="text" name="id" class="input-field" placeholder="Enter ID" required>
+
+        <input type="text" name="name" class="input-field" placeholder="Enter Full Name" required>
+
+        <input type="tel" name="contact" class="input-field" placeholder="Enter Contact Number" required>
+
+        <input type="text" name="username" class="input-field" placeholder="Enter Username" required>
+
+        <input type="password" name="password" class="input-field" placeholder="Enter Password" required>
+
+        <button type="submit" class="btn">Sign Up</button>
+
+        <p class="login-text">
+            Already have an account? 
+            <a href="Login.html">Login</a>
+        </p>
+
+    </form>
+</div>
+</body>
+</html>
